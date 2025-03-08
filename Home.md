@@ -17,4 +17,4 @@ Welcome to The Isle Evrima Server Manager wiki! This is an ongoing Wiki being cr
 * [Why does the UI look terrible?](https://github.com/Crash0v3r1de/the-isle-evrima-manager/wiki/)
 * [Is there a Discord server for this?](https://discord.gg/bRGpRZWbK8)
 * [How do I submit an Issue or Feature request?](https://github.com/Crash0v3r1de/the-isle-evrima-manager/issues)
-* [Typical resource usage of this tool](https://github.com/Crash0v3r1de/the-isle-evrima-manager/wiki/Typical-Resource-Usage)
+* [Typical resource usage of this tool](https://github.com/Crash0v3r1de/the-isle-evrima-manager/wiki/FAQ's)
