@@ -5,7 +5,6 @@ Welcome to The Isle Evrima Server Manager wiki! This is an ongoing Wiki being cr
 ### [Project Functionality Status](https://github.com/Crash0v3r1de/the-isle-evrima-manager/wiki/)
 ### [Compiled Releases](https://github.com/Crash0v3r1de/the-isle-evrima-manager/releases)
 
-
 ## Quickstart Steps
 * [Runtime Requirements](https://github.com/Crash0v3r1de/the-isle-evrima-manager/wiki/)
 * [Installation Steps](https://github.com/Crash0v3r1de/the-isle-evrima-manager/wiki/)
@@ -18,3 +17,5 @@ Welcome to The Isle Evrima Server Manager wiki! This is an ongoing Wiki being cr
 * [Is there a Discord server for this?](https://discord.gg/bRGpRZWbK8)
 * [How do I submit an Issue or Feature request?](https://github.com/Crash0v3r1de/the-isle-evrima-manager/issues)
 * [Typical resource usage of this tool](https://github.com/Crash0v3r1de/the-isle-evrima-manager/wiki/FAQ's)
+
+### [Offical Docs and Links from Devs](https://github.com/Crash0v3r1de/The-Isle-Evrima-Manager/wiki/Offical-Documents-from-Devs)
